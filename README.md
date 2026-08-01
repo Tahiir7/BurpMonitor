@@ -1,4 +1,4 @@
-# Burp Monitor - Per-App Traffic Capture for FYP
+# Burp Monitor - Per-App Traffic Capture 
 
 An Android app that lets a user select installed apps and route **only
 their** network traffic through Burp Suite for interception and
